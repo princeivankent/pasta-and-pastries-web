@@ -8,12 +8,11 @@
       <!-- Main Footer Content -->
       <div class="grid grid-cols-1 md:grid-cols-3 gap-12 mb-12">
         <!-- Brand Section -->
-        <div class="text-center md:text-left">
-          <h3 class="text-2xl font-heading font-bold mb-4 group">
-            Pasta & Pastries
-            <span class="block text-base font-body italic text-gradient mt-1">by Cha</span>
-          </h3>
-          <p class="text-base-content/70 leading-relaxed font-body mb-4">
+        <div class="flex flex-col items-center md:items-start">
+          <div class="mb-4">
+            <app-logo variant="full" size="lg" [showTagline]="true"></app-logo>
+          </div>
+          <p class="text-base-content/70 leading-relaxed font-body mb-4 text-center md:text-left">
             A small family business bringing comfort food to your table
           </p>
           <div class="inline-block px-4 py-2 bg-olive-green/10 rounded-full border border-olive-green/20">

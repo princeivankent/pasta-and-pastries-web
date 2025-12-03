@@ -1,11 +1,8 @@
 <header class="sticky top-0 w-full glass-effect backdrop-blur-lg border-b border-white/20 shadow-soft z-50 transition-all duration-300">
   <div class="container mx-auto px-4 md:px-6">
     <div class="flex items-center justify-between py-4 md:py-5">
-      <!-- Brand -->
-      <a routerLink="/" class="group text-2xl md:text-3xl font-heading font-bold tracking-tight text-neutral transition-all duration-300 hover:scale-105">
-        Pasta & Pastries
-        <span class="text-base font-body italic text-gradient group-hover:opacity-80 transition-opacity duration-300">by Cha</span>
-      </a>
+      <!-- Brand Logo -->
+      <app-logo variant="horizontal" size="md" [showTagline]="true"></app-logo>
 
       <!-- Mobile Menu Button -->
       <button

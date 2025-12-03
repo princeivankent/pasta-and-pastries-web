@@ -1,0 +1,54 @@
+<a routerLink="/" class="logo-container" [class]="'logo-' + variant + ' logo-size-' + size">
+  <!-- Logo Icon: Fork with Pasta & Wheat -->
+  <svg class="logo-icon" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+    <!-- Wheat Stalks (Left) -->
+    <g class="wheat-left" opacity="0.8">
+      <path d="M20 70 L20 30 M20 35 L15 33 M20 40 L15 38 M20 45 L15 43 M20 35 L25 33 M20 40 L25 38 M20 45 L25 43"
+            stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+      <ellipse cx="20" cy="32" rx="3" ry="5" fill="currentColor" opacity="0.6"/>
+    </g>
+
+    <!-- Fork with Pasta Swirl (Center) -->
+    <g class="pasta-fork">
+      <!-- Fork Handle -->
+      <rect x="47" y="55" width="6" height="35" rx="3" fill="currentColor"/>
+
+      <!-- Fork Prongs -->
+      <path d="M45 30 L45 55 M50 25 L50 55 M55 30 L55 55"
+            stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+
+      <!-- Pasta Swirl -->
+      <path class="pasta-swirl"
+            d="M 35 35 Q 40 25, 50 20 Q 60 25, 65 35 Q 60 40, 50 42 Q 40 40, 35 35"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="3"
+            stroke-linecap="round"
+            opacity="0.9"/>
+      <path class="pasta-swirl-inner"
+            d="M 40 35 Q 43 30, 50 28 Q 57 30, 60 35"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2.5"
+            stroke-linecap="round"
+            opacity="0.7"/>
+    </g>
+
+    <!-- Wheat Stalks (Right) -->
+    <g class="wheat-right" opacity="0.8">
+      <path d="M80 70 L80 30 M80 35 L75 33 M80 40 L75 38 M80 45 L75 43 M80 35 L85 33 M80 40 L85 38 M80 45 L85 43"
+            stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+      <ellipse cx="80" cy="32" rx="3" ry="5" fill="currentColor" opacity="0.6"/>
+    </g>
+
+    <!-- Decorative Dots -->
+    <circle cx="30" cy="55" r="2" fill="currentColor" opacity="0.4"/>
+    <circle cx="70" cy="55" r="2" fill="currentColor" opacity="0.4"/>
+  </svg>
+
+  <!-- Logo Text -->
+  <div class="logo-text" [class.hidden]="variant === 'icon'">
+    <div class="logo-main-text">Pasta & Pastries</div>
+    <div class="logo-tagline" *ngIf="showTagline">by Cha</div>
+  </div>
+</a>

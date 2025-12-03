@@ -1,0 +1,188 @@
+.logo-container {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  cursor: pointer;
+
+  &:hover {
+    transform: scale(1.05);
+
+    .logo-icon {
+      .pasta-swirl {
+        stroke-dashoffset: 0;
+        opacity: 1;
+      }
+    }
+  }
+
+  // Active state
+  &:active {
+    transform: scale(0.98);
+  }
+}
+
+// Logo Icon
+.logo-icon {
+  color: #6B8E23; // Olive green
+  transition: all 0.3s ease;
+
+  .pasta-swirl {
+    stroke-dasharray: 200;
+    stroke-dashoffset: 200;
+    animation: drawPasta 2s ease-in-out forwards;
+    animation-delay: 0.3s;
+  }
+
+  .wheat-left,
+  .wheat-right {
+    animation: sway 3s ease-in-out infinite;
+  }
+
+  .wheat-right {
+    animation-delay: 0.5s;
+  }
+}
+
+// Logo Text
+.logo-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.2;
+}
+
+.logo-main-text {
+  font-family: inherit;
+  font-weight: 700;
+  color: #2c3e50; // Dark neutral
+  letter-spacing: -0.02em;
+  transition: color 0.3s ease;
+}
+
+.logo-tagline {
+  font-family: inherit;
+  font-style: italic;
+  font-weight: 400;
+  background: linear-gradient(135deg, #6B8E23 0%, #8FBC8F 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  opacity: 0.9;
+  transition: opacity 0.3s ease;
+}
+
+// Variant: Horizontal (for navbar)
+.logo-horizontal {
+  flex-direction: row;
+  gap: 0.75rem;
+
+  .logo-text {
+    justify-content: center;
+  }
+}
+
+// Variant: Icon only
+.logo-icon-only {
+  .logo-text {
+    display: none;
+  }
+}
+
+// Variant: Full/Stacked (for footer/hero)
+.logo-full {
+  flex-direction: column;
+  gap: 0.5rem;
+  text-align: center;
+
+  .logo-text {
+    align-items: center;
+  }
+}
+
+// Size: Small
+.logo-size-sm {
+  .logo-icon {
+    width: 2rem;
+    height: 2rem;
+  }
+
+  .logo-main-text {
+    font-size: 1.125rem; // 18px
+  }
+
+  .logo-tagline {
+    font-size: 0.75rem; // 12px
+  }
+}
+
+// Size: Medium (default)
+.logo-size-md {
+  .logo-icon {
+    width: 2.5rem;
+    height: 2.5rem;
+  }
+
+  .logo-main-text {
+    font-size: 1.5rem; // 24px
+  }
+
+  .logo-tagline {
+    font-size: 0.875rem; // 14px
+  }
+}
+
+// Size: Large
+.logo-size-lg {
+  .logo-icon {
+    width: 4rem;
+    height: 4rem;
+  }
+
+  .logo-main-text {
+    font-size: 2rem; // 32px
+  }
+
+  .logo-tagline {
+    font-size: 1rem; // 16px
+  }
+}
+
+// Animations
+@keyframes drawPasta {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes sway {
+  0%, 100% {
+    transform: rotate(0deg);
+    transform-origin: bottom center;
+  }
+  25% {
+    transform: rotate(-2deg);
+    transform-origin: bottom center;
+  }
+  75% {
+    transform: rotate(2deg);
+    transform-origin: bottom center;
+  }
+}
+
+// Responsive adjustments
+@media (max-width: 768px) {
+  .logo-size-md {
+    .logo-icon {
+      width: 2rem;
+      height: 2rem;
+    }
+
+    .logo-main-text {
+      font-size: 1.25rem; // 20px
+    }
+
+    .logo-tagline {
+      font-size: 0.75rem; // 12px
+    }
+  }
+}

@@ -10,10 +10,11 @@ import { ToastService } from '../../services/toast.service';
 import { CartItem } from '../../models/cart-item';
 import { User } from '@angular/fire/auth';
 import { AddressDialogComponent } from '../address-dialog/address-dialog.component';
+import { LogoComponent } from '../logo/logo.component';
 
 @Component({
   selector: 'app-navbar',
-  imports: [RouterLink, RouterLinkActive, CommonModule, AddressDialogComponent],
+  imports: [RouterLink, RouterLinkActive, CommonModule, AddressDialogComponent, LogoComponent],
   templateUrl: './navbar.component.html',
   styleUrl: './navbar.component.scss'
 })
